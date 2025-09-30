@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HoReCa Reservations", "HoReCa Reservations\HoReCa Reservations.csproj", "{88FC43D6-616A-4974-B833-133A0F0AEA18}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{88FC43D6-616A-4974-B833-133A0F0AEA18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88FC43D6-616A-4974-B833-133A0F0AEA18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88FC43D6-616A-4974-B833-133A0F0AEA18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88FC43D6-616A-4974-B833-133A0F0AEA18}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59CC669B-5874-4CEE-97EE-0B1E9400D614}
+	EndGlobalSection
+EndGlobal

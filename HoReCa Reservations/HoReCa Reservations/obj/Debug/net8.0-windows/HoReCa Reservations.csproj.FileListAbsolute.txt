@@ -1,0 +1,279 @@
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.exe
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.deps.json
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.runtimeconfig.json
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.pdb
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Form1.resources
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.GenerateResource.cache
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfoInputs.cache
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfo.cs
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.CoreCompileInputs.cache
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.sourcelink.json
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\refint\HoReCa Reservations.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.pdb
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.genruntimeconfig.cache
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\ref\HoReCa Reservations.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Properties.Resources.resources
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.SignIn.resources
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.AssemblyReference.cache
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa R.DA8FF165.Up2Date
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.exe
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.deps.json
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.runtimeconfig.json
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.pdb
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.AssemblyReference.cache
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Form1.resources
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Properties.Resources.resources
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.SignIn.resources
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.GenerateResource.cache
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfoInputs.cache
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfo.cs
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.CoreCompileInputs.cache
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.sourcelink.json
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa R.DA8FF165.Up2Date
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\refint\HoReCa Reservations.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.pdb
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.genruntimeconfig.cache
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\ref\HoReCa Reservations.dll
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Register.resources
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.exe
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.deps.json
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.runtimeconfig.json
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.pdb
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.AssemblyReference.cache
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Form1.resources
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Properties.Resources.resources
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Register.resources
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.SignIn.resources
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.GenerateResource.cache
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.GeneratedMSBuildEditorConfig.editorconfig
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfoInputs.cache
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfo.cs
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.CoreCompileInputs.cache
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.sourcelink.json
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa R.DA8FF165.Up2Date
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\refint\HoReCa Reservations.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.pdb
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.genruntimeconfig.cache
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\ref\HoReCa Reservations.dll
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Register.resources
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.exe
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.deps.json
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.runtimeconfig.json
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\HoReCa Reservations.pdb
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.AssemblyReference.cache
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Form1.resources
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Properties.Resources.resources
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.Register.resources
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.SignIn.resources
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.GenerateResource.cache
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfoInputs.cache
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.AssemblyInfo.cs
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.csproj.CoreCompileInputs.cache
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa R.DA8FF165.Up2Date
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\refint\HoReCa Reservations.dll
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.pdb
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa Reservations.genruntimeconfig.cache
+C:\Users\sosan\Desktop\HoReCa\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\ref\HoReCa Reservations.dll
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.MainForm.resources
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.MainForm.resources
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.ClientForm.resources
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.ClientForm.resources
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.MainForm.resources
+C:\Users\Paula\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.ClientForm.resources
+D:\Wildcats\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.RoomsTablesForm.resources
+C:\Users\sosan\Documents\GitHub\Wildcats\HoReCa Reservations\HoReCa Reservations\obj\Debug\net8.0-windows\HoReCa_Reservations.RoomsTablesForm.resources
